@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistema de Notas - Escola</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Sistema de Lançamento de Notas</h1>
+    <p>Preencha as notas mensais (1 e 2) em cada bimestre. O sistema calculará a soma, média e a média final.</p>
+  </header>
+
+  <main>
+    <!-- Estrutura de 4 bimestres -->
+    <!-- Bimestre 1 -->
+    <section class="bimester" id="bimester-1">
+      <h2>Bimestre 1</h2>
+      <div class="inputs">
+        <label for="b1-grade1">Nota 1:</label>
+        <input id="b1-grade1" type="number" step="0.01" min="0" max="100">
+
+        <label for="b1-grade2">Nota 2:</label>
+        <input id="b1-grade2" type="number" step="0.01" min="0" max="100">
+
+        <button id="b1-calc" class="calc-btn">Calcular</button>
+        <button id="b1-clear" class="clear-btn">Limpar</button>
+      </div>
+      <div class="results">
+        <p>Soma: <span id="b1-sum">—</span></p>
+        <p>Média: <strong id="b1-avg">—</strong></p>
+      </div>
+    </section>
+
+    <!-- Bimestre 2 -->
+    <section class="bimester" id="bimester-2">
+      <h2>Bimestre 2</h2>
+      <div class="inputs">
+        <label for="b2-grade1">Nota 1:</label>
+        <input id="b2-grade1" type="number" step="0.01">
+
+        <label for="b2-grade2">Nota 2:</label>
+        <input id="b2-grade2" type="number" step="0.01">
+
+        <button id="b2-calc" class="calc-btn">Calcular</button>
+        <button id="b2-clear" class="clear-btn">Limpar</button>
+      </div>
+      <div class="results">
+        <p>Soma: <span id="b2-sum">—</span></p>
+        <p>Média: <strong id="b2-avg">—</strong></p>
+      </div>
+    </section>
+
+    <!-- Bimestre 3 -->
+    <section class="bimester" id="bimester-3">
+      <h2>Bimestre 3</h2>
+      <div class="inputs">
+        <label for="b3-grade1">Nota 1:</label>
+        <input id="b3-grade1" type="number" step="0.01">
+
+        <label for="b3-grade2">Nota 2:</label>
+        <input id="b3-grade2" type="number" step="0.01">
+
+        <button id="b3-calc" class="calc-btn">Calcular</button>
+        <button id="b3-clear" class="clear-btn">Limpar</button>
+      </div>
+      <div class="results">
+        <p>Soma: <span id="b3-sum">—</span></p>
+        <p>Média: <strong id="b3-avg">—</strong></p>
+      </div>
+    </section>
+
+    <!-- Bimestre 4 -->
+    <section class="bimester" id="bimester-4">
+      <h2>Bimestre 4</h2>
+      <div class="inputs">
+        <label for="b4-grade1">Nota 1:</label>
+        <input id="b4-grade1" type="number" step="0.01">
+
+        <label for="b4-grade2">Nota 2:</label>
+        <input id="b4-grade2" type="number" step="0.01">
+
+        <button id="b4-calc" class="calc-btn">Calcular</button>
+        <button id="b4-clear" class="clear-btn">Limpar</button>
+      </div>
+      <div class="results">
+        <p>Soma: <span id="b4-sum">—</span></p>
+        <p>Média: <strong id="b4-avg">—</strong></p>
+      </div>
+    </section>
+
+    <!-- Média final -->
+    <section id="final-results">
+      <h2>Média Final</h2>
+      <p>Média geral dos 4 bimestres: <strong id="final-average">—</strong></p>
+      <button id="final-calc">Calcular Média Final</button>
+      <button id="final-clear">Limpar Tudo</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desenvolvido para professores - Versão 1.0</p>
+  </footer>
+
+  <!-- ✅ Apenas uma chamada do script -->
+  <script src="main.js" defer></script>
+</body>
+</html>
